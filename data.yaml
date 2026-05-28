@@ -1,0 +1,13 @@
+path: ./dataset
+
+train: train
+val: validate
+test: test
+
+nc: 4
+
+names:
+    0: juvM
+    1: juvF
+    2: adM
+    3: adF
